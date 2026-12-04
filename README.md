@@ -4,7 +4,7 @@ agentic ds
 
 Made with ❤️ by Eric Ma (@ericmjl).
 
-I offer training for small teams on practical ways to do data science with coding agents; get in touch via my shortmail link: https://ericmjl--shortmail-run-app.modal.run/send/cce87ae9c1d7
+I offer training for small teams on practical ways to do data science with coding agents; get in touch via my shortmail link: https://shortmail.nonlinearlabs.ai/send/ericmjl
 
 ## Related blog posts
 
